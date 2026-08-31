@@ -1,0 +1,21 @@
+[package]
+name = "flashfm-tui"
+version = "0.1.0"
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
+ratatui.workspace = true
+crossterm.workspace = true
+tui-input.workspace = true
+tokio.workspace = true
+anyhow.workspace = true
+tracing.workspace = true
+open.workspace = true
+flashfm-core = { path = "../core" }
+flashfm-config = { path = "../config" }
+flashfm-dfir = { path = "../dfir" }
+chrono = "0.4.45"
+dirs = "6.0.0"

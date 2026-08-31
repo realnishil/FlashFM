@@ -1,0 +1,26 @@
+[package]
+name = "flashfm"
+version = "0.1.0"
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+repository.workspace = true
+default-run = "flashfm"
+
+[[bin]]
+name = "flashfm"
+path = "src/main.rs"
+
+[dependencies]
+clap.workspace = true
+tracing.workspace = true
+tracing-subscriber.workspace = true
+tracing-appender.workspace = true
+anyhow.workspace = true
+tokio.workspace = true
+
+flashfm-core = { path = "../core" }
+flashfm-tui = { path = "../tui" }
+flashfm-config = { path = "../config" }
+dirs = "6.0.0"
+crossterm.workspace = true

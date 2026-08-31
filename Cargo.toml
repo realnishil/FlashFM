@@ -1,0 +1,58 @@
+[workspace]
+resolver = "2"
+members = [
+    "core",
+    "tui",
+    "config",
+    "search",
+    "preview",
+    "plugin",
+    "cli", "dfir",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+authors = ["FlashFM Contributors"]
+description = "A Lightning-Fast Open Source CLI File Manager"
+license = "MIT"
+repository = "https://github.com/flashfm/flashfm"
+
+[workspace.dependencies]
+# Async & Concurrency
+tokio = { version = "1.37.0", features = ["full"] }
+crossbeam-channel = "0.5.12"
+rayon = "1.10.0"
+
+# UI
+ratatui = { version = "0.26.1", features = ["crossterm"] }
+crossterm = "0.27.0"
+tui-input = "0.8.0"
+
+# Filesystem
+ignore = "0.4.22"
+notify = "6.1.1"
+trash = "3.3.1"
+open = "5.1.2"
+
+# Search
+fuzzy-matcher = "0.3.7"
+regex = "1.10.4"
+
+# Config & Serde
+serde = { version = "1.0.198", features = ["derive"] }
+toml = "0.8.12"
+directories = "5.0.1"
+
+# Error Handling & Logging
+anyhow = "1.0.82"
+thiserror = "1.0.59"
+tracing = "0.1.40"
+tracing-subscriber = { version = "0.3.18", features = ["env-filter"] }
+tracing-appender = "0.2.3"
+
+# CLI
+clap = { version = "4.5.4", features = ["derive"] }
+
+# Plugins
+mlua = { version = "0.9.7", features = ["lua54", "vendored"] }
